@@ -18,7 +18,7 @@
 <section class="section">
     <div class="wrap two-col">
 
-        <div class="prose">
+        <div class="prose text-justify">
             <p class="eyebrow">Tentang Perusahaan</p>
             <h2>Latar Belakang Perusahaan</h2>
 
@@ -133,7 +133,7 @@
         <header class="section-head">
             <p class="eyebrow">Ruang Lingkup Perusahaan</p>
             <h2>Tujuan dan Maksud</h2>
-            <p>
+            <p class = "section-description">
                 Bidang kegiatan dan ruang lingkup usaha PT Amreta
                 Viryatama Engineering meliputi:
             </p>
