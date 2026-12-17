@@ -47,7 +47,7 @@
     </div>
 </section>
 
-<section class="section section-tint">
+<section class="section section-tint partners-section">
     <div class="wrap">
         <header class="section-head">
             <p class="eyebrow">Jaringan</p>
