@@ -6,7 +6,7 @@
 <section class="page-hero">
     <div class="wrap">
         <p class="eyebrow">Kontak</p>
-        <h1>Mari berdiskusi tentang kebutuhan air Anda</h1>
+        <h1>Hubungi Kami</h1>
     </div>
     @include('partials.wave')
 </section>

@@ -51,7 +51,7 @@ h1,h2,h3{line-height:1.15;margin:0}
 /* hero */
 .hero,.page-hero{position:relative;color:#fff;background:var(--deep);box-shadow:inset 0 0 0 1000px #1174e697;overflow:hidden}
 .hero{padding:120px 0 140px;background:url('/images/brand/gedung.jpg');box-shadow:inset 0 0 0 1000px #1174e697;background-size:cover;background-position:center;background-repeat:no-repeat}
-.page-hero{padding:120px 0 120px}
+.page-hero{padding:120px 0 120px;background:url('/images/brand/gedung2.jpeg');box-shadow:inset 0 0 0 1000px #1174e697}
 .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
 .eyebrow{margin:0 0 14px;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--aqua);text-decoration:underline;text-decoration-color:var(--green);text-justify:underline;text-decoration-thickness:2px;text-underline-offset:6px}
 .hero h1{font-family:var(--display);font-weight:600;font-size:clamp(2.1rem,4.4vw,3.4rem);letter-spacing:-.01em}
